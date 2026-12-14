@@ -1,0 +1,11 @@
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\bin\Debug\net10.0\UtmBuilder.Core.deps.json
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\bin\Debug\net10.0\UtmBuilder.Core.dll
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\bin\Debug\net10.0\UtmBuilder.Core.pdb
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.AssemblyInfoInputs.cache
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.AssemblyInfo.cs
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.csproj.CoreCompileInputs.cache
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.dll
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\refint\UtmBuilder.Core.dll
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\UtmBuilder.Core.pdb
+C:\dev\projetos\UtmBuilder\UtmBuilder.Core\obj\Debug\net10.0\ref\UtmBuilder.Core.dll
